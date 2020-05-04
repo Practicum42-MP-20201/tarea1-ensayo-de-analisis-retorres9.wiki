@@ -1,0 +1,10 @@
+**UNIVERSIDAD TÉCNICA PARTICULAR DE LOJA**
+**GP 4.2**
+**Nombre: ​ Roberth Esteban Torres Reyes**
+**Docente: ​ Ing. Audrey Romero**
+
+***
+La película contagio, ayuda a dar a entender como el descubrimiento de un nuevo virus, y con la mortalidad presentada puede afectar a la sociedad en general, más aún si la sociedad no se encuentra preparada para afrontar todos los desafíos que ello conlleva, como pueden ser desafíos en los sistemas de salud, que se pueden ver colapsados así también como indirectamente los sistemas financieros de las sociedades donde se presente este tipo de casos.
+**¿Cómo puede ayudar mi trabajo de titulación?**
+Dentro de mi trabajo de titulación se mide el consumo energético de las aplicaciones de software, ahora bien para ser de ayuda en una situación similar, esta se puede visualizar de las siguientes maneras dado que en el caso de que se den toques de queda y distanciamiento social, esto se traduce en el aumento de personas conectadas a la Internet, debido a que no hay mucho por hacer dentro de algunos hogares, esto se traduce en la disminución de la velocidad de conexión, aumento en el consumo eléctrico de los hogares, lo cual lleva al aumento en las facturas por paga, mientras que si se utiliza herramientas para la medición del consumo energético se podría hallar puntos críticos que aumenten ya sea el consumo energético o que aumenten la cantidad de datos consumida en una conexión.
+Además dentro de los estudios que se realizan para encontrar una cura se utiliza también equipos computacionales, que en muchos de los casos no se encuentran optimizados, los cuales a primera vista no tiene vital importancia, pero cuando se trata de la rapidez con la que se obtiene grandes resultados ahí si se puede observar como la falta de optimización por parte de los desarrolladores podría demorar una posible cura, mientras que en mi trabajo de titulación al momento de realiza a cabo mediciones, se puede determinar en qué puntos se puede mejorar el consumo, por lo tanto esto implica en que los procesos para la obtención se puedan dar de una manera mucho más eficiente.
